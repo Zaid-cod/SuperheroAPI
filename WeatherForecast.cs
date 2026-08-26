@@ -1,5 +1,6 @@
 //namespace superheroApi
-//{
+//{ 
+// public class{
 //    public class WeatherForecast
 //    {
 //        public DateOnly Date { get; set; }
